@@ -53,13 +53,13 @@
 		"vitest": "^4.1.11"
 	},
 	"dependencies": {
-		"@noble/ciphers": "^2.4.0",
-		"@noble/hashes": "^2.4.0",
+		"@noble/ciphers": "^2.5.0",
+		"@noble/hashes": "^2.5.0",
 		"big-integer": "^1.6.52",
 		"compare-versions": "^6.1.1",
 		"jszip": "^3.10.2",
 		"linkify-it": "^6.1.0",
-		"mammoth": "^1.12.3",
+		"mammoth": "^1.13.1",
 		"pdf-parse": "^2.4.5",
 		"qrcode": "^1.5.4",
 		"telegram": "2.25.11"
